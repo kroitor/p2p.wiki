@@ -1,8 +1,11 @@
 Здесь будет собираться категоризированный список статей по разным темам.
 
 - Zero knowledge
+
   - [Fiat-Shamir heuristic](https://en.wikipedia.org/wiki/Fiat%E2%80%93Shamir_heuristic) – насколько я понял, некий общий алгоритм преобразования интерактивного ZK в неинтерактивный (NIZK)
+
   - zkSNARK
+
       - [zkSNARK in a Nutshell](http://chriseth.github.io/notes/articles/zksnarks/zksnarks.pdf) тутор из блога Ethereum
       - [QAP from Zero to Hero](https://medium.com/@VitalikButerin/quadratic-arithmetic-programs-from-zero-to-hero-f6d558cea649) детальный разбор механики QAP от бутерина
       - [vnTinyRAM](https://blog.plan99.net/vntinyram-7b9d5b299097) пост Mike Hearn
