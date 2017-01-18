@@ -1,5 +1,11 @@
 Здесь будет собираться категоризированный список статей по разным темам.
 
+- Elliptic Curves
+
+  - [Elliptic Curve Cryptography: A Gentle Introduction](http://andrea.corbellini.name/2015/05/17/elliptic-curve-cryptography-a-gentle-introduction/) статья с теорией + анимациями, демонстрирующими правила сложения точек на кривых. См. также другие статьи в этом блоге на эту тему.
+
+  - [Bitcoin in a Nutshell: Cryptography](https://habrahabr.ru/post/319868/) статья на Хабре про ECDSA применительно к биткоину.
+
 - Zero knowledge
 
   - [Fiat-Shamir heuristic](https://en.wikipedia.org/wiki/Fiat%E2%80%93Shamir_heuristic) (wiki) насколько я понял, некий общий алгоритм преобразования интерактивного ZK в неинтерактивный (NIZK). В качестве примера приводится описание протокола для дискретного логарифма.
