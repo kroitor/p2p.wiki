@@ -2,7 +2,7 @@
 
 - Zero knowledge
 
-  - [Fiat-Shamir heuristic](https://en.wikipedia.org/wiki/Fiat%E2%80%93Shamir_heuristic) насколько я понял, некий общий алгоритм преобразования интерактивного ZK в неинтерактивный (NIZK)
+  - [Fiat-Shamir heuristic](https://en.wikipedia.org/wiki/Fiat%E2%80%93Shamir_heuristic) насколько я понял, некий общий алгоритм преобразования интерактивного ZK в неинтерактивный (NIZK). В качестве примера приводится описание протокола для дискретного логарифма.
 
   - zkSNARK
 
