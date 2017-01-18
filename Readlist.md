@@ -1,7 +1,7 @@
 Здесь будет собираться категоризированный список статей по разным темам.
 
 - Zero knowledge
-  - [https://en.wikipedia.org/wiki/Fiat%E2%80%93Shamir_heuristic](Fiat-Shamir heuristic)
+  - [Fiat-Shamir heuristic](https://en.wikipedia.org/wiki/Fiat%E2%80%93Shamir_heuristic)
   - zkSNARK
       - [zkSNARK in a Nutshell](http://chriseth.github.io/notes/articles/zksnarks/zksnarks.pdf) тутор из блога Ethereum
       - [QAP from Zero to Hero](https://medium.com/@VitalikButerin/quadratic-arithmetic-programs-from-zero-to-hero-f6d558cea649) детальный разбор механики QAP от бутерина
