@@ -1,5 +1,11 @@
 Здесь будет собираться категоризированный список статей по разным темам.
 
+- DAG
+
+  - [SPECTRE: Serialization of Proof-of-Work Events, Confirming Transactions via Recursive Election](https://medium.com/@avivzohar/the-spectre-protocol-7dbbebb707b5#.d96jtmgvc) вводная статья про алгоритм консенсуса [SPECTRE](https://eprint.iacr.org/2016/1159.pdf) от его автора. Куда читабельнее чем пейпер. См. также критику там в комментариях, и еще [на реддите](https://www.reddit.com/r/Bitcoin/comments/5jbsny/spectre_a_fast_and_scalable_distributed_ledger/).
+
+  - [Flaws In DAG As A Decentralised Type Of Consensus System](http://www.bitcoinplus.org/content/flaws-dag-decentralised-type-consensus-system.php) про концептуальные проблемы с консенсусом на графах.
+
 - Distributed Consensus
 
   - [Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) классическая работа, где формально доказывается невозможность детерминистического консенсуса в распределённой системе. Т.е. возможен лишь probabilistic consensus, что и представляет из себя и Биткоин, и все подобное ему.
