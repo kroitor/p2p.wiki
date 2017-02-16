@@ -1,5 +1,9 @@
 Здесь будет собираться категоризированный список статей по разным темам.
 
+- Distributed Consensus
+
+  - [Impossibility of Distributed Consensus with One Faulty Process (85)](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) классическая работа, где формально доказывается невозможность детерминистического консенсуса в распределённой системе. Т.е. возможен лишь probabilistic consensus, что и представляет из себя и Биткоин, и все подобное ему.
+
 - Elliptic Curves
 
   - [Elliptic Curve Cryptography: A Gentle Introduction](http://andrea.corbellini.name/2015/05/17/elliptic-curve-cryptography-a-gentle-introduction/) статья с теорией + анимациями, демонстрирующими правила сложения точек на кривых. См. также другие статьи в этом блоге на эту тему.
