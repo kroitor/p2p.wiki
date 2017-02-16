@@ -2,7 +2,7 @@
 
 - Distributed Consensus
 
-  - [Impossibility of Distributed Consensus with One Faulty Process (85)](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) классическая работа, где формально доказывается невозможность детерминистического консенсуса в распределённой системе. Т.е. возможен лишь probabilistic consensus, что и представляет из себя и Биткоин, и все подобное ему.
+  - [Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) классическая работа, где формально доказывается невозможность детерминистического консенсуса в распределённой системе. Т.е. возможен лишь probabilistic consensus, что и представляет из себя и Биткоин, и все подобное ему.
 
 - Elliptic Curves
 
