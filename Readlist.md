@@ -28,4 +28,6 @@
 
 - Abstract math
 
-  - [Axiom of Choice: The Programmers Guide](http://www.i-programmer.info/programming/theory/6156-axiom-of-choice-the-programmers-guide-.html) Хорошее объяснение сути проблемы с «аксиомой выбора» в математике.
+  - [Axiom of Choice: The Programmers Guide](http://www.i-programmer.info/programming/theory/6156-axiom-of-choice-the-programmers-guide-.html) хорошее объяснение сути проблемы с «аксиомой выбора» в математике.
+
+  - [Первая проблема Гильберта: континуум-гипотеза](http://www.mccme.ru/mmmf-lectures/books/books/books.php?book=2&page=2) про бесконечные множества Кантора и доказанную независимость континуум-гипотезы от других аксиом теории множеств (чем-то похоже на историю с аксиомой о параллельных прямых в евклидовой геометрии).
