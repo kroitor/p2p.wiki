@@ -25,3 +25,7 @@
       - [zkSNARK in a Nutshell](http://chriseth.github.io/notes/articles/zksnarks/zksnarks.pdf) тутор из блога Ethereum
       - [QAP from Zero to Hero](https://medium.com/@VitalikButerin/quadratic-arithmetic-programs-from-zero-to-hero-f6d558cea649) детальный разбор механики QAP от бутерина
       - [vnTinyRAM](https://blog.plan99.net/vntinyram-7b9d5b299097) пост Mike Hearn
+
+- Abstract math
+
+  - [Axiom of Choice: The Programmers Guide](http://www.i-programmer.info/programming/theory/6156-axiom-of-choice-the-programmers-guide-.html) Хорошее объяснение сути проблемы с «аксиомой выбора» в математике.
